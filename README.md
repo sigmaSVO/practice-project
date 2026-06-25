@@ -1,1 +1,1 @@
-# practice-project
+# practice-projectИсправление: описание ошибки входа в систему
